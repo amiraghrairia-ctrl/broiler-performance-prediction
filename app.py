@@ -1,3 +1,94 @@
+st.markdown("""
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+    html, body, [class*="css"] {
+        font-family: 'Cairo', sans-serif !important;
+        color: #0F172A !important;
+    }
+
+    .stApp {
+        background-color: #F8FAFC !important;
+        color: #0F172A !important;
+    }
+
+    [data-testid="stSidebar"] {
+        background-color: #EEF2F6 !important;
+        color: #0F172A !important;
+    }
+
+    .hero-banner {
+        background: linear-gradient(135deg, #047857 0%, #0284C7 100%);
+        padding: 1.4rem 1.2rem;
+        border-radius: 16px;
+        color: #FFFFFF !important;
+        text-align: center;
+        margin-bottom: 1rem;
+        box-shadow: 0 6px 18px rgba(2, 132, 199, 0.22);
+    }
+
+    .hero-banner h1, .hero-banner p {
+        color: #FFFFFF !important;
+        margin: 0.2rem 0;
+    }
+
+    .info-panel {
+        background-color: #FFFFFF !important;
+        border: 2px solid #0284C7 !important;
+        border-radius: 14px;
+        padding: 1rem 1.2rem;
+        margin-bottom: 1rem;
+        color: #0F172A !important;
+        box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    /* خطر عالي: أحمر واضح جداً */
+    .risk-high {
+        background-color: #FEE2E2 !important;
+        border: 1.5px solid #EF4444 !important;
+        border-right: 7px solid #DC2626 !important;
+        padding: 0.95rem 1.1rem;
+        border-radius: 12px;
+        margin-bottom: 0.75rem;
+        color: #7F1D1D !important;
+    }
+
+    /* تنبيه متوسط: برتقالي/أصفر واضح جداً */
+    .risk-med {
+        background-color: #FEF3C7 !important;
+        border: 1.5px solid #F59E0B !important;
+        border-right: 7px solid #D97706 !important;
+        padding: 0.95rem 1.1rem;
+        border-radius: 12px;
+        margin-bottom: 0.75rem;
+        color: #78350F !important;
+    }
+
+    /* وضع آمن: أخضر واضح جداً */
+    .risk-safe {
+        background-color: #DCFCE7 !important;
+        border: 1.5px solid #22C55E !important;
+        border-right: 7px solid #16A34A !important;
+        padding: 0.95rem 1.1rem;
+        border-radius: 12px;
+        margin-bottom: 0.75rem;
+        color: #14532D !important;
+    }
+
+    .stButton > button, [data-testid="stFormSubmitButton"] > button {
+        background-color: #047857 !important;
+        color: #FFFFFF !important;
+        border: none !important;
+        border-radius: 10px !important;
+        font-weight: 700 !important;
+    }
+
+    .stButton > button:hover, [data-testid="stFormSubmitButton"] > button:hover {
+        background-color: #065F46 !important;
+        color: #FFFFFF !important;
+    }
+</style>
+""", unsafe_allow_html=True)
 import streamlit as st
 import pandas as pd
 import numpy as np
